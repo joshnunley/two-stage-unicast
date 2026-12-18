@@ -1,0 +1,59 @@
+{
+  "title": "Routing is optimal for two-stage multiple unicast",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "field": "Network coding / Information theory",
+  "short_title": "Two-stage multiple unicast",
+  "summary": "Two-stage coding gives no advantage over fractional routing for independent unicast. Joint success on half the inputs costs at most one bit per sender and per receiver. Includes Lean proofs.",
+  "keywords": [
+    "network-coding",
+    "multiple-unicast",
+    "fractional-routing",
+    "strong-converse",
+    "information-theory",
+    "lean4",
+    "mathlib"
+  ],
+  "problem": "Can coding in two synchronous stages have an unbounded advantage over fractional routing?",
+  "scope": "Independent inputs, arbitrary finite nonempty alphabets, deterministic local functions and a fixed schedule. The relay layer is nonempty. Error bounds use independent uniform inputs and simultaneous success.",
+  "results": {
+    "routing": {
+      "theorem": "TwoStage.two_stage_routing",
+      "statement": "An exact code yields nonnegative real flows through the same relay layer, with all demands met and separate first and second link budgets measured in log alphabet sizes."
+    },
+    "finite": {
+      "theorem": "TwoStage.success_bound",
+      "statement": "Let nonnegative integer prices p,q and d satisfy d(s,t) <= p(s,r)+q(r,t) for every relay r. For an integer m above every d(s,t) and at least one, the probability of simultaneous success is at most exp((p.a+q.b-d.x)/m^(number of sources)), where x,a,b are the log alphabet sizes."
+    },
+    "converse": {
+      "theorem": "TwoStage.strong_converse",
+      "statement": "For any fixed finite sets and fixed nonnegative rate and capacity arrays admitting no fractional routing, some c>0 bounds simultaneous success by exp(-c n) for every block length n, whenever message log sizes are at least n times the rates and link log sizes at most n times the capacities."
+    },
+    "sharp": {
+      "theorem": "TwoStage.sharp",
+      "statement": "One fractional routing can meet the demands after losing at most -log(p) nats in total at each source and at each sink when simultaneous success has probability p > 0."
+    }
+  },
+  "formalization": {
+    "files": [
+      "lean/Main.lean",
+      "lean/Converse.lean",
+      "lean/Sharp.lean",
+      "lean/JointGap.lean"
+    ],
+    "lean": "4.33.1",
+    "mathlib": "v4.33.1",
+    "modules": 29,
+    "axiom_reports": 135
+  },
+  "limitations": [
+    "The proof is for two transmission stages. General multiple unicast allows longer computations.",
+    "The graph interpretation, rounding, randomization and noisy-channel applications are paper arguments outside Lean.",
+    "Routing can split traffic. No integrality claim is made.",
+    "The fixed-graph converse exponent may be small. It is not claimed optimal.",
+    "No claim of priority. Independent human review is outstanding."
+  ],
+  "ai_disclosure": "AI_USE.md",
+  "repository": "https://github.com/joshnunley/two-stage-unicast"
+}

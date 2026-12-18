@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the preprint and identify the version used. See AI_USE.md for contributions.
+type: software
+title: Routing is optimal for two-stage multiple unicast (proofs and reproducibility files)
+authors:
+- family-names: Nunley
+  given-names: Joshua
+version: 0.1.0
+date-released: '2026-12-18'
+repository-code: https://github.com/joshnunley/two-stage-unicast
+keywords:
+- network-coding
+- multiple-unicast
+- fractional-routing
+- strong-converse
+- information-theory
+- lean4
+- mathlib
+preferred-citation:
+  type: unpublished
+  title: Routing is optimal for two-stage multiple unicast
+  authors:
+  - family-names: Nunley
+    given-names: Joshua
+  year: 2026
+  version: 0.1.0
+  notes: Research preprint with substantial AI assistance. See AI_USE.md.
+  url: https://github.com/joshnunley/two-stage-unicast/blob/v0.1.0/paper/paper.pdf

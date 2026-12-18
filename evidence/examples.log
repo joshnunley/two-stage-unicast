@@ -1,0 +1,5 @@
+Nonlinear code, ((2, 2, 1), (1, 2, 1)), 9 input bits, 13 record bits, 512 exact recoveries.
+All 128 directed cuts passed, weighted capacity 2 against weighted demand 3.
+Rectangle bound, 256 success sets and 64 tables per set, all inequalities passed.
+Error bound, 16 decoders, success 1/2, squared success at most 1/2.
+Noisy reduction, 262144 tables, 7750 good, 75776 successful, both read laws exact.
