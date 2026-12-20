@@ -1,0 +1,265 @@
+3.12.11 (main, Jul 24 2025, 13:31:16) [GCC 14.2.0]
+Hash check passed evidence/source.sha256 43
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking lean/Layers.lean
+'TwoStage.Attempt' does not depend on any axioms
+'TwoStage.Wins' does not depend on any axioms
+'TwoStage.Code' does not depend on any axioms
+'TwoStage.Prices' does not depend on any axioms
+
+Checking lean/Reindex.lean
+'TwoStage.recover' depends on axioms: [propext, Quot.sound]
+'TwoStage.readBack' depends on axioms: [propext, Quot.sound]
+'TwoStage.inject' depends on axioms: [propext, Quot.sound]
+
+Checking lean/Counting.lean
+'TwoStage.size_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.log_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.log_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Scaling.lean
+'TwoStage.rounded_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.integral_to_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Routes.lean
+'TwoStage.compact_usages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.convex_usages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.of_intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/LinkPrices.lean
+'TwoStage.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.price_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Cheapest.lean
+'TwoStage.via_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.first_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.second_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.cheapest' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Duality.lean
+'TwoStage.convex_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.closed_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Main.lean
+'TwoStage.all_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.two_stage_routing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Averages.lean
+'Rectangles.flag_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.flag_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.all_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.mean_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.swap_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.refresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Rectangles.lean
+'Rectangles.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rectangles.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Padding.lean
+'TwoStage.tail_equal' depends on axioms: [propext, Quot.sound]
+'TwoStage.aligned' depends on axioms: [propext, Quot.sound]
+'TwoStage.store_injective' depends on axioms: [propext, Quot.sound]
+
+Checking lean/Probability.lean
+'TwoStage.log_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.success_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Converse.lean
+'TwoStage.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.strong_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Fibers.lean
+'Information.in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.mass_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.rev_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.one_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Entropy.lean
+'Information.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.log_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.submod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.positive_given' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.trivial_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.at_most' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/EntAlphabet.lean
+'Information.sum_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.log_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.exact_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Joint.lean
+'Information.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.le_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.relates_inf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.relates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.upper_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.subadd_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.subadd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Correlation.lean
+'Information.other_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.joint_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.tc_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.tc_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.conditional_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Slices.lean
+'Information.mask_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.le_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.pad_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.pad_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.mask_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.one_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Diagram.lean
+'Information.Diagram.row_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.row_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.row_observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.row_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Noise.lean
+'Information.layer_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.determined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.penalty_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.first_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.second_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SourceLayers.lean
+'Information.Diagram.deficit_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.row_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.source_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.source_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SinkLayers.lean
+'Information.Diagram.decode_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.adjusted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.sink_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.sink_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Balance.lean
+'Information.Diagram.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Augment.lean
+'TwoStage.extra_relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.discard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.partial_routing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/JointGap.lean
+'Information.Diagram.to_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.joint_routing' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/SuccessSet.lean
+'TwoStage.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.all_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.exact_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.populated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.gap_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Sharp.lean
+'TwoStage.first_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.second_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.sharp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.covered_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Loss.lean
+'TwoStage.Routing.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.PartialRouting.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.feasible_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.minimum_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.loss_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Endpoint.lean
+'TwoStage.cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.cost_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.scale_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.loss_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.success_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.endpoint_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Advice.lean
+'TwoStage.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.advice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.random_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Parity.lean
+'TwoStage.Parity.card_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.Parity.card_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.Parity.win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.Parity.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.Parity.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.Parity.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Rounding.lean
+'TwoStage.round_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.total_at_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoStage.total_at_sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/ChannelBound.lean
+'Information.Diagram.Conditioned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Information.Diagram.channel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking lean/Seeded.lean
+'TwoStage.Seeded.Network' does not depend on any axioms
+'TwoStage.Seeded.simulate' depends on axioms: [propext, Quot.sound]
+'TwoStage.Seeded.recover' depends on axioms: [propext, Quot.sound]
+
+Checked 36 modules and 167 axiom reports.
+Axiom inventory matches 36 167
+Nonlinear code, ((2, 2, 1), (1, 2, 1)), 9 input bits, 13 record bits, 512 exact recoveries.
+All 128 directed cuts passed, weighted capacity 2 against weighted demand 3.
+Rectangle bound, 256 success sets and 64 tables per set, all inequalities passed.
+Error bound, 16 decoders, success 1/2, squared success at most 1/2.
+Noisy reduction, 262144 tables, 7750 good, 75776 successful, both read laws exact.
+d=5 p=2 q=3 [('second', 0), ('second', 1), ('second', 2), ('first', 1), ('first', 0)]
+Parity k=2..9, all words, half joint success, one bit lost per endpoint.
+Two BSC links, n=2, 168 successes out of 288, rho=7/12. Exact KL identity passed.
+Rejected all eight invalid checks.
+Hash check passed evidence/source.sha256 43
+Fresh checks passed all

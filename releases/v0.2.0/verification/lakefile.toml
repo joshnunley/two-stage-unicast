@@ -1,0 +1,7 @@
+name = "twoStageUnicast"
+version = "0.2.0"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
